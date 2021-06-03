@@ -39,3 +39,11 @@ MabiOPPA also includes user-created profiles, this is a preliminary feature whic
 
 Currently, we are working on a Roster Builder utility. This will allow Raid hosts to build rosters for their raids through a simple interface which provides the user with a database of registered character profiles. These profiles will include all of the relevant information required for a Raid host to make informed decisions about which users are suitable for which roles.
 Once the user is satisfied with their roster, they will be able to pass it off to OPPABot where it will automatically be formatted and posted in the users' Discord with full emoji and Discord UID compatibility, providing automatic pings for the relevant members.
+
+
+In the future, we will be releasing our Raid Calendar utility. This utility will provide information regarding scheduled raids up to a week in advance to both users and hosts, preventing the need for you to hop between various Discord servers to find a raid to join, or to make sure that your raid won't conflict with anyone else's. Through the Raid Calendar utility, users will be able to participate efficiently in multiple raids and raid hosts will no longer need to worry that scheduling conflicts will tie up their core members! Users of MabiOPPA will be able to sign-up to scheduled raids using their registered profiles from within the app, providing raid hosts with a larger pool of participants to choose from if they need to fill out their roster.
+With OPPABot integration, recruitment posts for scheduled raids will automatically be posted in your Discord server and emoji sign-ups will automatically be displayed within the Raid Calendar utility. 
+
+With the Raid Calendar utility, hosts will be able to set up an automatic raid cancellation if there are not enough signups within a time of their choosing, and OPPABot will automatically post a raid cancellation notice to your Discord server.
+
+It is our hope that, by providing scheduled raids through a comprehensive calendar interface, Raid Calendar will facilitate more efficient raiding for all users and improve server-wide participation allowing more users to raid more often.
