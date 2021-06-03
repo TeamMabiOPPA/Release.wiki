@@ -12,7 +12,10 @@ MabiOPPA is a utility which has been developed to allow everyone to enjoy Mabino
 
 ### Why did we develop MabiOPPA?
 
-(Gimme a story, OPPA)
+The Crusader Raid system in Mabinogi is one that requires between 14 and 16 players to fulfil individual roles in cooperation with each-other in order to successfully complete the raid. In order to achieve this, players typically use Discord to schedule, organise and recruit for raids. However, Discord servers are limited in terms of their user pool and Discord itself doesn't provide any specific utilities which are useful for scheduling or organising these raids. This often means that raid hosts have to make use of several external tools in order to keep track of available players and their suitability for various roles and to keep track of raid metrics such the duration of the raid, successes and fails as well as drops.
+
+This lack of a solution makes raiding a cumbersome and time-consuming process. This is why we developed MabiOPPA as an all-in-one solution; a utility to allow users to easily interact with predefined tools and enable them to form, manage and participate in raids more efficiently. 
+We want MabiOPPA to alleviate the inconveniences associated with raid team composition and timetabling, in order to make Crusader Raids a less daunting process that can be enjoyed by everyone!
 ***
 
 
