@@ -23,7 +23,6 @@ We want MabiOPPA to alleviate the inconveniences associated with raid team compo
 
 Currently, MabiOPPA has two completed features and is aimed at Raid hosts running Hasidim.
 
-
 * **RunCounter**
 
 The RunCounter utility provides users with a timer and one-touch controls to start/end runs, mark successes and failures and mark Leather, Juice and Eidos drops. This information is then automatically formatted into a 'Raid Report' which can be copied as plain text for the user to post on their social media platforms, or passed on to the second feature.
